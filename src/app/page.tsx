@@ -56,8 +56,8 @@ export default function Home() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <img src="/logo.png" alt="Medi-Loft Logo" className="w-10 h-10 rounded-lg object-cover" />
-              <span className="text-2xl font-bold text-foreground">Medi-Loft Pharmacy</span>
+              <img src="/whitecross_transparent.png" alt="Whitecross Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+              <span className="text-2xl font-bold text-foreground">Whitecross Pharmacy</span>
             </div>
             <div className="hidden md:flex items-center gap-8">
               <a href="#home" className={`text-muted-foreground hover:text-primary`}>
@@ -74,9 +74,11 @@ export default function Home() {
               </a>
             </div>
             <div className="flex items-center gap-4">
-              <Button className="bg-[#0B7138] hover:bg-[#095c30] hidden md:flex">
-                Order via WhatsApp
-                <ChevronRight className="w-4 h-4 ml-1" />
+              <Button className="bg-[#0B7138] hover:bg-[#095c30] hidden md:flex" asChild>
+                <a href="https://wa.me/263779876543?text=Hi%20Whitecross%20Pharmacy%2C%20I%20would%20like%20to%20order...">
+                  WhatsApp Your Prescription
+                  <ChevronRight className="w-4 h-4 ml-1" />
+                </a>
               </Button>
               <button
                 onClick={() => {
@@ -111,23 +113,25 @@ export default function Home() {
                 </Badge>
               </div>
               <h1 className={`text-4xl md:text-6xl font-bold text-foreground leading-tight`}>
-                Your Trusted
+                Caring for Your Health,
                 <br />
-                <span className="text-muted-foreground">Community Pharmacy</span>
+                <span className="text-muted-foreground">Every Day</span>
               </h1>
               <p className={`text-lg text-muted-foreground max-w-full md:max-w-md`}>
-                Quality healthcare services and medication in the heart of Harare CBD. Same-day delivery across Harare and surrounding areas.
+                Professional pharmaceutical care at 12 Samora Machel Avenue, Harare CBD. Same-day delivery within Harare and scheduled deliveries for chronic patients.
               </p>
               <div className="flex flex-wrap items-center gap-4">
-                <Button className="bg-[#0B7138] hover:bg-[#095c30] text-white px-6 py-3 md:px-8 md:py-6 text-base md:text-lg">
-                  Order via WhatsApp
-                  <ChevronRight className="w-5 h-5 ml-2" />
+                <Button className="bg-[#0B7138] hover:bg-[#095c30] text-white px-6 py-3 md:px-8 md:py-6 text-base md:text-lg" asChild>
+                  <a href="https://wa.me/263779876543?text=Hi%20Whitecross%20Pharmacy%2C%20I%20need%20assistance...">
+                    WhatsApp Your Prescription
+                    <ChevronRight className="w-5 h-5 ml-2" />
+                  </a>
                 </Button>
-                <a href="https://wa.me/263771234567?text=Hi%20Medi-Loft%20Pharmacy%2C%20I%20would%20like%20to%20check%20stock%20for..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
-                  <MessageCircle className="w-4 h-4" /> Send Prescription
+                <a href="https://wa.me/263779876543?text=Hi%20Whitecross%20Pharmacy%2C%20I%20would%20like%20to%20send%20my%20prescription..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
+                  <MessageCircle className="w-4 h-4" /> WhatsApp Your Prescription
                 </a>
                 <a
-                  href="tel:+263242123456"
+                  href="tel:+263242789321"
                   className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}
                 >
                   <Phone className="w-4 h-4" /> Call Us
@@ -135,7 +139,7 @@ export default function Home() {
               </div>
                 <div className={`bg-card p-4 md:p-6 rounded-2xl shadow-lg w-full md:w-auto text-center`}> 
                   <div className={`text-4xl md:text-5xl font-bold text-foreground`}>Mon-Sat</div>
-                  <div className={`text-sm text-muted-foreground mt-1`}>Professional Service</div>
+                  <div className={`text-sm text-muted-foreground mt-1`}>8:00 AM - 6:30 PM</div>
                 </div>
             </div>
             <div className="relative">
@@ -165,7 +169,7 @@ export default function Home() {
                 color: "#E8F5E9",
               },
               {
-                name: "Chronic Medication",
+                name: "Chronic & Preventative Care",
                 image: "https://ugc.same-assets.com/MjkkwgnViWDccC1zx_IPB57sZiFABwmq.jpeg",
                 color: "#E3F2FD",
               },
@@ -317,28 +321,28 @@ export default function Home() {
               },
               {
                 icon: Thermometer,
-                name: "Diabetes Monitoring Support",
-                desc: "Blood sugar testing and guidance",
+                name: "Diabetes Support & Advice",
+                desc: "Blood sugar monitoring and diabetic care guidance",
               },
               {
                 icon: Stethoscope,
                 name: "Medication Counselling",
-                desc: "Expert advice on proper medication use",
+                desc: "Professional advice on medication use and management",
               },
               {
                 icon: Phone,
-                name: "Minor Ailment Advice",
-                desc: "Professional guidance for common health issues",
+                name: "Minor Ailment Consultations",
+                desc: "Expert guidance for common health concerns",
               },
               {
                 icon: Truck,
                 name: "Same-Day Delivery",
-                desc: "Delivery within Harare and surrounding areas",
+                desc: "Delivery within Harare, scheduled for chronic patients",
               },
               {
                 icon: ShoppingCart,
-                name: "Corporate & Bulk Supply",
-                desc: "Business and institutional orders",
+                name: "Corporate & Institutional Supply",
+                desc: "Bulk orders for businesses and institutions",
               },
             ].map((service, index) => (
               <Card key={index} className={`p-6 hover:shadow-lg transition-shadow cursor-pointer bg-card border-border`}>
@@ -432,9 +436,9 @@ export default function Home() {
       <section className={`py-20 bg-popover`}>
         <div className="container mx-auto px-4">
           <h2 className={`text-4xl font-bold text-center text-foreground mb-16`}>
-            Featured
+            Featured Healthcare
             <br />
-            <span className={`text-muted-foreground`}>Healthcare Solutions</span>
+            <span className={`text-muted-foreground`}>Solutions</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
@@ -484,14 +488,14 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <Card className={`bg-primary text-white p-8 overflow-hidden relative`}>
               <div className="relative z-10">
-                <h3 className="text-2xl font-bold mb-2">Meet Our Team</h3>
+                <h3 className="text-2xl font-bold mb-2">Our Professional Team</h3>
                 <p className={`text-white mb-4`}>
-                  Licensed by the Pharmacists Council of Zimbabwe
+                  Registered pharmacists licensed by the Pharmacists Council of Zimbabwe
                   <br />
-                  Professional pharmaceutical care you can trust
+                  Trusted pharmaceutical care for the community
                 </p>
                 <Button className={`bg-white text-primary hover:bg-gray-100`}>
-                  Contact Us
+                  Talk to a Pharmacist
                   <ChevronRight className="w-4 h-4 ml-2" />
                 </Button>
               </div>
@@ -506,14 +510,14 @@ export default function Home() {
 
             <Card className={`bg-card p-8 overflow-hidden relative border-border`}>
               <div className="relative z-10">
-                <h3 className={`text-2xl font-bold mb-2 text-foreground`}>Expert Advice</h3>
+                <h3 className={`text-2xl font-bold mb-2 text-foreground`}>Professional Advice</h3>
                 <p className={`text-muted-foreground mb-4`}>
-                  Medication counselling and minor ailment advice
+                  Medication counselling and minor ailment consultations
                   <br />
-                  Professional guidance for your health
+                  Expert guidance for your health needs
                 </p>
                 <Button variant="outline" className={`border-border text-muted-foreground hover:bg-popover`}>
-                  Ask a Question
+                  WhatsApp Your Question
                   <ChevronRight className="w-4 h-4 ml-2" />
                 </Button>
               </div>
@@ -534,26 +538,26 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className={`text-4xl font-bold text-foreground mb-4`}>
-              Trusted by the
+              Trusted by Our
               <br />
-              Harare Community
+              Community
             </h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {[
               {
                 rating: 5,
-                text: "Very professional service. They always have my chronic medication in stock and the pharmacist takes time to explain everything clearly. Highly recommend!",
+                text: "Whitecross Pharmacy has been managing my chronic medication for years. The pharmacists are knowledgeable and the service is always professional. Highly recommend!",
                 author: "T. Moyo",
               },
               {
                 rating: 5,
-                text: "Convenient location in the CBD and friendly staff. I appreciate their medication counselling service - they genuinely care about patient health.",
+                text: "Excellent service at this pharmacy. The staff are friendly and helpful, and I appreciate the free blood pressure monitoring. They genuinely care about their customers' health.",
                 author: "S. Mutasa",
               },
               {
-                rating: 4,
-                text: "Reliable pharmacy with good stock levels. The free blood pressure checks are a great service for the community. Keep up the good work!",
+                rating: 5,
+                text: "Very reliable pharmacy with consistent stock availability. The medication counselling service is invaluable. Great asset to the Harare CBD community!",
                 author: "P. Ncube",
               },
             ].map((review, index) => (
@@ -586,13 +590,15 @@ export default function Home() {
           <div className={`gradient-delivery rounded-3xl p-12 relative overflow-hidden`}>
             <div className="relative z-10 max-w-xl">
               <h2 className={`text-4xl font-bold text-foreground mb-4`}>
-                Same-day delivery within Harare
+                Same-Day Delivery Within Harare
                 <br />
-                Next-day delivery for surrounding areas
+                Scheduled Deliveries for Chronic Patients
               </h2>
-              <Button className={`bg-white text-primary hover:bg-gray-100`}>
-                Order via WhatsApp
-                <ChevronRight className="w-4 h-4 ml-2" />
+              <Button className={`bg-white text-primary hover:bg-gray-100`} asChild>
+                <a href="https://wa.me/263779876543?text=Hi%20Whitecross%20Pharmacy%2C%20I%20would%20like%20to%20arrange%20delivery...">
+                  WhatsApp Your Prescription
+                  <ChevronRight className="w-4 h-4 ml-2" />
+                </a>
               </Button>
             </div>
             <div className="absolute right-0 bottom-0 w-96 h-full">
@@ -632,7 +638,7 @@ export default function Home() {
                 },
                 {
                   q: "What are your operating hours?",
-                  a: "Monday-Friday: 8:00 AM - 6:00 PM, Saturday: 8:00 AM - 2:00 PM. Closed Sundays & Public Holidays.",
+                  a: "Monday-Friday: 8:00 AM - 6:30 PM, Saturday: 8:00 AM - 3:00 PM. Closed Sundays & Public Holidays.",
                 },
             ].map((faq, index) => (
               <Card key={index} className={`p-6 cursor-pointer hover:shadow-md bg-card border-border`}>
@@ -657,11 +663,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <img src="/logo.png" alt="Medi-Loft Logo" className="w-10 h-10 rounded-lg object-cover" />
-                <span className="text-xl font-bold">Medi-Loft Pharmacy</span>
+                <img src="/whitecross_transparent.png" alt="Whitecross Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+                <span className="text-xl font-bold">Whitecross Pharmacy</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                Your Trusted Community Pharmacy
+                Caring for Your Health, Every Day
               </p>
             </div>
             <div>
@@ -670,20 +676,20 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div>+263 242 123 456</div>
+                    <div>+263 242 789 321</div>
                     <div className="text-xs">Main Line</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-2">
                   <MessageCircle className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div>+263 77 123 4567</div>
+                    <div>+263 77 987 6543</div>
                     <div className="text-xs">WhatsApp</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-2">
                   <Mail className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>info@mediloft.co.zw</div>
+                  <div>info@whitecrosspharmacy.co.zw</div>
                 </div>
               </div>
             </div>
@@ -693,8 +699,8 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div className="font-medium text-white">Medi-Loft Pharmacy</div>
-                    <div>45 Samora Machel Avenue</div>
+                    <div className="font-medium text-white">Whitecross Pharmacy</div>
+                    <div>12 Samora Machel Avenue</div>
                     <div>Harare CBD, Zimbabwe</div>
                   </div>
                 </div>
@@ -707,14 +713,14 @@ export default function Home() {
                   <Clock className="w-4 h-4 flex-shrink-0" />
                   <div>
                     <div className="font-medium text-white">Monday - Friday</div>
-                    <div>8:00 AM - 6:00 PM</div>
+                    <div>8:00 AM - 6:30 PM</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-2">
                   <Clock className="w-4 h-4 flex-shrink-0" />
                   <div>
                     <div className="font-medium text-white">Saturday</div>
-                    <div>8:00 AM - 2:00 PM</div>
+                    <div>8:00 AM - 3:00 PM</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-2">
@@ -730,7 +736,7 @@ export default function Home() {
           <div className="border-t border-gray-800 pt-8">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <p className="text-sm text-gray-400">
-                © 2025 Medi-Loft Pharmacy. Licensed by the Pharmacists Council of Zimbabwe (PCZ). All rights reserved.
+                © 2025 Whitecross Pharmacy. Licensed by the Pharmacists Council of Zimbabwe (PCZ). All rights reserved.
               </p>
               <div className="flex items-center gap-6 text-sm text-gray-400">
                 <a href="#" className="hover:text-white">
@@ -747,10 +753,10 @@ export default function Home() {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/263771234567?text=Hi%20Medi-Loft%20Pharmacy%2C%20I%20need%20assistance%20with..."
+        href="https://wa.me/263779876543?text=Hi%20Whitecross%20Pharmacy%2C%20I%20need%20assistance%20with..."
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp Medi-Loft Pharmacy"
+        aria-label="WhatsApp Whitecross Pharmacy"
         className={`fixed bottom-6 right-6 w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-lg transition-colors duration-300 ease-in-out hover:opacity-95 z-50 relative`}
       >
         <span className="absolute -inset-1 rounded-full bg-primary opacity-20 animate-ping"></span>
@@ -771,7 +777,7 @@ export default function Home() {
 
       {/* Call Voice Agent Button */}
       <a
-        href="tel:+263242123456"
+        href="tel:+263242789321"
         className={`fixed bottom-40 right-6 bg-primary text-white px-6 py-3 rounded-full shadow-lg transition-opacity hover:opacity-90 z-50 flex items-center gap-2`}
       >
         <Phone className="w-5 h-5" />

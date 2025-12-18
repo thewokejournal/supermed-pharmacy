@@ -15,11 +15,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Medi-Loft Pharmacy — Harare CBD, Zimbabwe | Your Trusted Community Pharmacy",
+  title: "Whitecross Pharmacy — Harare CBD, Zimbabwe | Caring for Your Health, Every Day",
   description:
-    "Medi-Loft Pharmacy is located at 45 Samora Machel Avenue in Harare CBD, offering prescription medicines, chronic medication refills, vitamins & supplements, blood pressure checks, diabetes monitoring, and same-day delivery within Harare. Licensed by the Pharmacists Council of Zimbabwe.",
+    "Whitecross Pharmacy is located at 12 Samora Machel Avenue in Harare CBD, offering prescription medicines, chronic medication management, vitamins & supplements, free blood pressure monitoring, diabetes support, and same-day delivery within Harare. Licensed by the Pharmacists Council of Zimbabwe.",
   icons: {
-    icon: "/favicon.png",
+    icon: "/whitecross_transparent.png",
   },
 };
 
