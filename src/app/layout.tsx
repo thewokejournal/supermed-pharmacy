@@ -15,11 +15,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Whitecross Pharmacy — Harare CBD, Zimbabwe | Caring for Your Health, Every Day",
+  title: "Trinity Pharmacy — Harare, Zimbabwe | Faith. Care. Health.",
   description:
-    "Whitecross Pharmacy is located at 12 Samora Machel Avenue in Harare CBD, offering prescription medicines, chronic medication management, vitamins & supplements, free blood pressure monitoring, diabetes support, and same-day delivery within Harare. Licensed by the Pharmacists Council of Zimbabwe.",
+    "Trinity Pharmacy is located at 8 Fife Avenue, Avenues, Harare, serving central Harare with prescription medicines, chronic medication management, vitamins & supplements, blood pressure & blood sugar monitoring, same-day delivery, and 24/7 AI voice support. Trusted community pharmacy.",
   icons: {
-    icon: "/whitecross_transparent.png",
+    icon: "/trinity.png",
   },
 };
 
