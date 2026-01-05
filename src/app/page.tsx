@@ -56,8 +56,8 @@ export default function Home() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <img src="/trinity.png" alt="Trinity Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-              <span className="text-2xl font-bold text-foreground">Trinity Pharmacy</span>
+              <img src="/supermed.png" alt="SuperMed Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+              <span className="text-2xl font-bold text-foreground">SuperMed Pharmacy</span>
             </div>
             <div className="hidden md:flex items-center gap-8">
               <a href="#home" className={`text-muted-foreground hover:text-primary`}>
@@ -75,8 +75,8 @@ export default function Home() {
             </div>
             <div className="flex items-center gap-4">
               <Button className="bg-[#0B7138] hover:bg-[#095c30] hidden md:flex" asChild>
-                <a href="https://wa.me/263789981100?text=Hi%20Trinity%20Pharmacy%2C%20I%20would%20like%20to%20order...">
-                  Order via WhatsApp
+                <a href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20would%20like%20to%20enquire...">
+                  Contact Us
                   <ChevronRight className="w-4 h-4 ml-1" />
                 </a>
               </Button>
@@ -113,22 +113,22 @@ export default function Home() {
                 </Badge>
               </div>
               <h1 className={`text-4xl md:text-6xl font-bold text-foreground leading-tight`}>
-                Trusted Healthcare
+                Your Trusted Community
                 <br />
-                <span className="text-muted-foreground">at the Heart of Harare</span>
+                <span className="text-muted-foreground">Pharmacy in Bulawayo</span>
               </h1>
               <p className={`text-lg text-muted-foreground max-w-full md:max-w-md`}>
-                Chronic medication, everyday essentials, expert pharmacists, and same-day delivery. Serving Avenues, CBD, Milton Park, Belgravia, Avondale, and surrounding suburbs.
+                Prescription medicines, everyday health essentials, and professional pharmacy care — all in one place. Serving the Bulawayo community.
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <Button className="bg-[#0B7138] hover:bg-[#095c30] text-white px-6 py-3 md:px-8 md:py-6 text-base md:text-lg" asChild>
-                  <a href="https://wa.me/263789981100?text=Hi%20Trinity%20Pharmacy%2C%20I%20need%20assistance...">
-                    Order via WhatsApp
+                  <a href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20need%20assistance...">
+                    Contact the Pharmacy
                     <ChevronRight className="w-5 h-5 ml-2" />
                   </a>
                 </Button>
-                <a href="https://wa.me/263789981100?text=Hi%20Trinity%20Pharmacy%2C%20I%20would%20like%20to%20send%20my%20prescription..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
-                  <MessageCircle className="w-4 h-4" /> Check Stock
+                <a href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20would%20like%20to%20check%20availability..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
+                  <MessageCircle className="w-4 h-4" /> Check Product Availability
                 </a>
                 <a
                   href="tel:+263789981100"
@@ -138,8 +138,8 @@ export default function Home() {
                 </a>
               </div>
                 <div className={`bg-card p-4 md:p-6 rounded-2xl shadow-lg w-full md:w-auto text-center`}> 
-                  <div className={`text-4xl md:text-5xl font-bold text-foreground`}>7 Days</div>
-                  <div className={`text-sm text-muted-foreground mt-1`}>Open Daily</div>
+                  <div className={`text-4xl md:text-5xl font-bold text-foreground`}>Mon-Sat</div>
+                  <div className={`text-sm text-muted-foreground mt-1`}>Open 6 Days</div>
                 </div>
             </div>
             <div className="relative">
@@ -229,25 +229,25 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {[
               {
-                name: "Vitamin C 1000mg",
-                price: "$6.00",
+                name: "Vitamin C",
+                price: "Enquire",
                 image:
                   "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop",
               },
               {
-                name: "Omega-3 Fish Oil",
-                price: "$14.00",
+                name: "Multivitamins",
+                price: "Enquire",
                 image:
                   "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400&h=400&fit=crop",
               },
               {
-                name: "Zinplex Tabs",
-                price: "$8.00",
+                name: "Immune Support",
+                price: "Enquire",
                 image: "/products/vitamin-c-1000mg.svg",
               },
               {
-                name: "Immune Booster Pack",
-                price: "$12.00",
+                name: "Health Supplements",
+                price: "Enquire",
                 image:
                   "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&h=400&fit=crop",
               },
@@ -300,49 +300,49 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Our Services</h2>
           <p className={`text-center text-muted-foreground mb-16 max-w-2xl mx-auto`}>
-            Comprehensive pharmaceutical services tailored to meet your health needs
+            Professional community pharmacy services for Bulawayo residents
           </p>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {[
               {
                 icon: Pill,
-                name: "Prescription Dispensing & Chronic Disease Management",
-                desc: "Professional dispensing with refill reminders",
+                name: "Prescription Dispensing",
+                desc: "Dispensing with valid prescription",
               },
               {
                 icon: Heart,
-                name: "Over-The-Counter (OTC) Medicines",
-                desc: "Wide range of OTC medications available",
+                name: "Chronic Medication Support",
+                desc: "Refill reminders and ongoing support",
               },
               {
                 icon: Activity,
-                name: "Blood Pressure & Blood Sugar Monitoring",
-                desc: "Free health monitoring services",
+                name: "Over-the-Counter Medication",
+                desc: "Wide range of OTC health products",
               },
               {
                 icon: Thermometer,
-                name: "Wellness, Vitamins & Herbal Supplements",
-                desc: "Quality supplements for optimal health",
+                name: "Basic Health Guidance",
+                desc: "Professional advice on health products",
               },
               {
                 icon: Stethoscope,
-                name: "Medical Equipment & Homecare Devices",
-                desc: "BP monitors, glucometers, nebulisers & more",
+                name: "Medical Supplies",
+                desc: "Thermometers, BP monitors, and more",
               },
               {
                 icon: Phone,
-                name: "24/7 AI Voice Agent",
-                desc: "Stock checks, hours & enquiries anytime",
+                name: "Product Availability Enquiries",
+                desc: "Check stock via phone or WhatsApp",
               },
               {
                 icon: Truck,
-                name: "Same-Day Delivery Across Harare",
-                desc: "Fast reliable delivery service",
+                name: "Local Delivery",
+                desc: "Same-day delivery within Bulawayo",
               },
               {
                 icon: ShoppingCart,
-                name: "Corporate & Institutional Supply",
-                desc: "Bulk orders for businesses and institutions",
+                name: "Corporate Supply Enquiries",
+                desc: "Institutional and bulk orders",
               },
             ].map((service, index) => (
               <Card key={index} className={`p-6 hover:shadow-lg transition-shadow cursor-pointer bg-card border-border`}>
@@ -360,83 +360,72 @@ export default function Home() {
       {/* Product Catalogue */}
       <section id="products" className={`py-20 bg-background`}>
         <div className="container mx-auto px-4">
-          <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Our Medicines & Products</h2>
-          <p className={`text-center text-muted-foreground mb-12`}>Comprehensive pharmacy inventory for all your healthcare needs</p>
+          <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Product Categories</h2>
+          <p className={`text-center text-muted-foreground mb-12`}>Representative range of products typically available at community pharmacies</p>
           {(
             [
               {
-                name: "Chronic Medication",
+                name: "Prescription & Chronic Medication",
                 items: [
-                  { n: "Coversyl Plus", p: "$18.00" },
-                  { n: "Telmisartan 40mg", p: "$10.00" },
-                  { n: "Amlodipine 5mg", p: "$4.00" },
-                  { n: "Metformin XR", p: "$8.00" },
-                  { n: "Insulin Mixtard", p: "$18.00" },
-                  { n: "Atorvastatin 20mg", p: "$12.00" },
-                  { n: "Losartan 50mg", p: "$7.00" },
+                  { n: "Blood pressure medication", p: "" },
+                  { n: "Diabetes medication", p: "" },
+                  { n: "Cholesterol management", p: "" },
+                  { n: "Chronic disease support", p: "" },
                 ],
               },
               {
-                name: "Pain & Fever",
+                name: "Pain, Fever & Inflammation",
                 items: [
-                  { n: "Panado", p: "$2.50" },
-                  { n: "Panado Extra", p: "$3.00" },
-                  { n: "Ibuprofen 400mg", p: "$4.00" },
-                  { n: "Myprodol", p: "$5.00" },
+                  { n: "Paracetamol-based products", p: "" },
+                  { n: "Ibuprofen-based products", p: "" },
+                  { n: "Combination pain relief", p: "" },
                 ],
               },
               {
                 name: "Cold, Flu & Respiratory",
                 items: [
-                  { n: "Coryx", p: "$4.00" },
-                  { n: "Benylin Chesty", p: "$7.00" },
-                  { n: "BronCleer", p: "$4.00" },
-                  { n: "ACC 600", p: "$7.00" },
+                  { n: "Cough syrups", p: "" },
+                  { n: "Decongestants", p: "" },
+                  { n: "Flu relief medication", p: "" },
                 ],
               },
               {
-                name: "Stomach & Digestion",
+                name: "Digestive Health",
                 items: [
-                  { n: "Buscopan", p: "$5.00" },
-                  { n: "Gaviscon", p: "$8.00" },
-                  { n: "Smecta", p: "$3.00" },
-                  { n: "Nexium 20mg", p: "$14.00" },
+                  { n: "Antacids", p: "" },
+                  { n: "Anti-spasmodics", p: "" },
+                  { n: "Oral rehydration solutions", p: "" },
                 ],
               },
               {
                 name: "Allergy Care",
                 items: [
-                  { n: "Cetirizine", p: "$4.00" },
-                  { n: "Allergex", p: "$3.50" },
-                  { n: "Avamys Nasal Spray", p: "$14.00" },
-                  { n: "Clarityne", p: "$7.00" },
+                  { n: "Antihistamines", p: "" },
+                  { n: "Nasal sprays", p: "" },
                 ],
               },
               {
-                name: "Mother & Baby",
+                name: "Mother & Baby Care",
                 items: [
-                  { n: "NAN Optipro 1", p: "$18.00" },
-                  { n: "Aptamil Gold", p: "$26.00" },
-                  { n: "Pampers Baby-Dry", p: "$16.00" },
-                  { n: "Panado Baby Syrup", p: "$3.50" },
+                  { n: "Infant formula", p: "" },
+                  { n: "Baby toiletries", p: "" },
+                  { n: "Fever and pain relief for children", p: "" },
                 ],
               },
               {
                 name: "Wellness & Supplements",
                 items: [
-                  { n: "Vitamin C 1000mg", p: "$6.00" },
-                  { n: "Omega-3 Fish Oil", p: "$14.00" },
-                  { n: "Zinplex Tabs", p: "$8.00" },
-                  { n: "Immune Booster Pack", p: "$12.00" },
+                  { n: "Vitamin C", p: "" },
+                  { n: "Multivitamins", p: "" },
+                  { n: "Immune support supplements", p: "" },
                 ],
               },
               {
-                name: "Medical Equipment",
+                name: "Medical Supplies",
                 items: [
-                  { n: "Omron BP Monitor", p: "$45.00" },
-                  { n: "Accu-Chek Glucometer", p: "$35.00" },
-                  { n: "Nebuliser Machine", p: "$35.00" },
-                  { n: "Digital Thermometer", p: "$6.00" },
+                  { n: "Thermometers", p: "" },
+                  { n: "Blood pressure monitors", p: "" },
+                  { n: "Glucometers", p: "" },
                 ],
               },
             ] as { name: string; items: { n: string; p: string }[] }[]
@@ -514,14 +503,14 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <Card className={`bg-primary text-white p-8 overflow-hidden relative`}>
               <div className="relative z-10">
-                <h3 className="text-2xl font-bold mb-2">Meet Our Team</h3>
+                <h3 className="text-2xl font-bold mb-2">Professional Pharmacy Team</h3>
                 <p className={`text-white mb-4`}>
-                  Pharmacist-in-Charge: Tariro Muchengeti (BPharm UZ, 10+ years)
+                  Licensed pharmacists providing community-based care
                   <br />
-                  Licensed by the Pharmacists Council of Zimbabwe
+                  Serving Bulawayo with professional standards
                 </p>
                 <Button className={`bg-white text-primary hover:bg-gray-100`}>
-                  Contact Our Pharmacist
+                  Contact Our Team
                   <ChevronRight className="w-4 h-4 ml-2" />
                 </Button>
               </div>
@@ -536,14 +525,14 @@ export default function Home() {
 
             <Card className={`bg-card p-8 overflow-hidden relative border-border`}>
               <div className="relative z-10">
-                <h3 className={`text-2xl font-bold mb-2 text-foreground`}>24/7 AI Support</h3>
+                <h3 className={`text-2xl font-bold mb-2 text-foreground`}>Product Enquiries</h3>
                 <p className={`text-muted-foreground mb-4`}>
-                  Check stock, hours, and enquiries anytime
+                  Check medication availability before visiting
                   <br />
-                  Call our AI Voice Agent for instant assistance
+                  Contact us via phone or WhatsApp
                 </p>
                 <Button variant="outline" className={`border-border text-muted-foreground hover:bg-popover`}>
-                  Call Voice Agent
+                  Make an Enquiry
                   <ChevronRight className="w-4 h-4 ml-2" />
                 </Button>
               </div>
@@ -573,18 +562,18 @@ export default function Home() {
             {[
               {
                 rating: 5,
-                text: "Trinity Pharmacy always has my chronic medication in stock. The pharmacists are professional and the delivery service is reliable. Highly recommended!",
-                author: "T. Moyo",
+                text: "SuperMed Pharmacy has been serving our family for years. Professional service and always helpful with finding the right medication. Great community pharmacy!",
+                author: "M. Ndlovu",
               },
               {
                 rating: 5,
-                text: "Great pharmacy in the heart of Avenues. The staff are friendly, prices are fair, and I love the AI voice agent for quick stock checks. Very convenient!",
-                author: "S. Mutasa",
+                text: "Reliable pharmacy in Bulawayo. The staff are knowledgeable and patient when explaining medication instructions. Highly recommended!",
+                author: "T. Sibanda",
               },
               {
                 rating: 5,
-                text: "Been using Trinity for over a year now. They remember my name, have good stock, and delivery is fast. A trusted community pharmacy!",
-                author: "P. Ncube",
+                text: "Convenient location and good service. They help with chronic medication refills and are always professional. A trusted pharmacy in our community.",
+                author: "S. Moyo",
               },
             ].map((review, index) => (
               <Card key={index} className={`p-6 bg-card border-border`}>
@@ -616,13 +605,13 @@ export default function Home() {
           <div className={`gradient-delivery rounded-3xl p-12 relative overflow-hidden`}>
             <div className="relative z-10 max-w-xl">
               <h2 className={`text-4xl font-bold text-foreground mb-4`}>
-                Same-Day Delivery Across Harare
+                Local Delivery Within Bulawayo
                 <br />
-                Fast, Reliable Service
+                Convenient Service for Our Community
               </h2>
               <Button className={`bg-white text-primary hover:bg-gray-100`} asChild>
-                <a href="https://wa.me/263789981100?text=Hi%20Trinity%20Pharmacy%2C%20I%20would%20like%20to%20arrange%20delivery...">
-                  Order for Delivery
+                <a href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20would%20like%20to%20arrange%20delivery...">
+                  Enquire About Delivery
                   <ChevronRight className="w-4 h-4 ml-2" />
                 </a>
               </Button>
@@ -647,24 +636,24 @@ export default function Home() {
           <div className="max-w-3xl mx-auto space-y-4">
             {[
               {
-                  q: "Do you deliver?",
-                  a: "Yes — same-day delivery across Harare. Delivery fee: $3–$7 depending on distance.",
+                  q: "Do you dispense prescription medication?",
+                  a: "Yes, with a valid prescription from a registered medical practitioner.",
                 },
                 {
-                  q: "Do you accept medical aid?",
-                  a: "Yes, selected schemes. We also accept USD Cash, Ecocash, ZIPIT, Bank Transfer, InnBucks, and Mukuru.",
+                  q: "Where are you located?",
+                  a: "SuperMed Pharmacy is based in Bulawayo, Zimbabwe. Contact us for exact location details.",
                 },
                 {
-                  q: "Can I check stock before visiting?",
-                  a: "Yes — WhatsApp us at +263 78 998 1100 or call our 24/7 AI Voice Agent at +263 71 445 7788.",
+                  q: "Can I enquire about product availability?",
+                  a: "Yes — contact us via phone or WhatsApp to check if specific products are in stock.",
                 },
                 {
-                  q: "Do you open on Sundays?",
-                  a: "Yes — 9:00 AM to 1:00 PM on Sundays and Public Holidays.",
+                  q: "Do you offer delivery services?",
+                  a: "Yes — local delivery is available within Bulawayo. Delivery fees apply based on distance.",
                 },
                 {
                   q: "What are your operating hours?",
-                  a: "Monday-Friday: 8:00 AM - 7:00 PM, Saturday: 8:00 AM - 5:00 PM, Sunday & Holidays: 9:00 AM - 1:00 PM.",
+                  a: "Typical hours: Monday-Friday: 8:00 AM - 6:00 PM, Saturday: 8:00 AM - 1:00 PM. Closed Sundays & Public Holidays.",
                 },
             ].map((faq, index) => (
               <Card key={index} className={`p-6 cursor-pointer hover:shadow-md bg-card border-border`}>
@@ -689,11 +678,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <img src="/trinity.png" alt="Trinity Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-                <span className="text-xl font-bold">Trinity Pharmacy</span>
+                <img src="/supermed.png" alt="SuperMed Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+                <span className="text-xl font-bold">SuperMed Pharmacy</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                Faith. Care. Health.
+                Your Trusted Community Pharmacy
               </p>
             </div>
             <div>
@@ -702,20 +691,20 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div>+263 78 998 1100</div>
-                    <div className="text-xs">Main / WhatsApp</div>
+                    <div>Contact for details</div>
+                    <div className="text-xs">Phone enquiries</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-2">
                   <MessageCircle className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div>+263 71 445 7788</div>
-                    <div className="text-xs">AI Voice Agent 24/7</div>
+                    <div>WhatsApp available</div>
+                    <div className="text-xs">Product enquiries</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-2">
                   <Mail className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>info@trinitypharmacy.co.zw</div>
+                  <div>Contact via phone</div>
                 </div>
               </div>
             </div>
@@ -725,9 +714,9 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div className="font-medium text-white">Trinity Pharmacy</div>
-                    <div>8 Fife Avenue, Avenues</div>
-                    <div>Harare, Zimbabwe</div>
+                    <div className="font-medium text-white">SuperMed Pharmacy</div>
+                    <div>Bulawayo</div>
+                    <div>Zimbabwe</div>
                   </div>
                 </div>
               </div>
@@ -739,21 +728,21 @@ export default function Home() {
                   <Clock className="w-4 h-4 flex-shrink-0" />
                   <div>
                     <div className="font-medium text-white">Monday - Friday</div>
-                    <div>8:00 AM - 7:00 PM</div>
+                    <div>8:00 AM - 6:00 PM</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-2">
                   <Clock className="w-4 h-4 flex-shrink-0" />
                   <div>
                     <div className="font-medium text-white">Saturday</div>
-                    <div>8:00 AM - 5:00 PM</div>
+                    <div>8:00 AM - 1:00 PM</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-2">
                   <Clock className="w-4 h-4 flex-shrink-0" />
                   <div>
                     <div className="font-medium text-white">Sunday & Public Holidays</div>
-                    <div>9:00 AM - 1:00 PM</div>
+                    <div>Closed</div>
                   </div>
                 </div>
               </div>
@@ -762,7 +751,7 @@ export default function Home() {
           <div className="border-t border-gray-800 pt-8">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <p className="text-sm text-gray-400">
-                © 2026 Trinity Pharmacy. Licensed by the Pharmacists Council of Zimbabwe (PCZ). All rights reserved.
+                © 2026 SuperMed Pharmacy. Licensed community pharmacy. This website represents a proposed digital presence. All rights reserved.
               </p>
               <div className="flex items-center gap-6 text-sm text-gray-400">
                 <a href="#" className="hover:text-white">
@@ -779,10 +768,10 @@ export default function Home() {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/263789981100?text=Hi%20Trinity%20Pharmacy%2C%20I%20need%20assistance%20with..."
+        href="https://wa.me/263789981100?text=Hi%20SuperMed%20Pharmacy%2C%20I%20need%20assistance%20with..."
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp Trinity Pharmacy"
+        aria-label="WhatsApp SuperMed Pharmacy"
         className={`fixed bottom-6 right-6 w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-lg transition-colors duration-300 ease-in-out hover:opacity-95 z-50 relative`}
       >
         <span className="absolute -inset-1 rounded-full bg-primary opacity-20 animate-ping"></span>
@@ -803,11 +792,11 @@ export default function Home() {
 
       {/* Call Voice Agent Button */}
       <a
-        href="tel:+263714457788"
+        href="tel:+263789981100"
         className={`fixed bottom-40 right-6 bg-primary text-white px-6 py-3 rounded-full shadow-lg transition-opacity hover:opacity-90 z-50 flex items-center gap-2`}
       >
         <Phone className="w-5 h-5" />
-        <span className="font-medium">Call AI Agent</span>
+        <span className="font-medium">Call Us</span>
       </a>
     </div>
   );

@@ -15,11 +15,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Trinity Pharmacy — Harare, Zimbabwe | Faith. Care. Health.",
+  title: "SuperMed Pharmacy — Bulawayo, Zimbabwe | Your Trusted Community Pharmacy",
   description:
-    "Trinity Pharmacy is located at 8 Fife Avenue, Avenues, Harare, serving central Harare with prescription medicines, chronic medication management, vitamins & supplements, blood pressure & blood sugar monitoring, same-day delivery, and 24/7 AI voice support. Trusted community pharmacy.",
+    "SuperMed Pharmacy is a community pharmacy based in Bulawayo, Zimbabwe, serving local residents with prescription dispensing, over-the-counter healthcare products, chronic medication support, and professional pharmacy care.",
   icons: {
-    icon: "/trinity.png",
+    icon: "/supermed.png",
   },
 };
 
